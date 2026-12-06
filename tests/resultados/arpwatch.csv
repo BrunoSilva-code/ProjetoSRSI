@@ -1,0 +1,7 @@
+epoch,iso,cenario,rep,evento,t_desde_inicio_s,linha
+1796579412.016,2026-12-06 17:50:12.015,S6_arpwatch,1,inicio,0.000,arranque
+1796579419.018,2026-12-06 17:50:19.018,S6_arpwatch,1,deteccao,7.003,Subject: changed ethernet address (172.23.0.3) eth0
+1796579654.744,2026-12-06 17:54:14.743,S6_arpwatch,2,inicio,0.000,arranque
+1796579661.747,2026-12-06 17:54:21.746,S6_arpwatch,2,deteccao,7.003,Subject: changed ethernet address (172.23.0.3) eth0
+1796579937.906,2026-12-06 17:58:57.906,S6_arpwatch,3,inicio,0.000,arranque
+1796579944.909,2026-12-06 17:59:04.909,S6_arpwatch,3,deteccao,7.003,Subject: changed ethernet address (172.23.0.3) eth0

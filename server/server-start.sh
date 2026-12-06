@@ -2,6 +2,20 @@
 set -e
 
 DATADIR=/var/lib/mysql
+CERTDIR=/etc/mysql/certs
+
+# Gerar certificados TLS auto-assinados na primeira vez (para a mitigacao TLS).
+# Sem cifra o atacante le as queries; com TLS o mesmo trafego fica ilegivel.
+if [ ! -f "$CERTDIR/server-cert.pem" ]; then
+  echo "[*] A gerar certificados TLS auto-assinados..."
+  mkdir -p "$CERTDIR"
+  openssl req -x509 -nodes -newkey rsa:2048 -days 365 \
+    -subj "/CN=mysql-server-lab" \
+    -keyout "$CERTDIR/server-key.pem" \
+    -out "$CERTDIR/server-cert.pem" >/dev/null 2>&1
+  chown -R mysql:mysql "$CERTDIR"
+  chmod 600 "$CERTDIR/server-key.pem"
+fi
 
 # Inicializar a base de dados na primeira vez (volume vazio)
 if [ ! -d "$DATADIR/mysql" ]; then

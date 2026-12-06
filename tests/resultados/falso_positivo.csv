@@ -1,0 +1,3 @@
+epoch,iso,cenario,rep,host,evento,ip,mac_ref,mac_obs,t_desde_inicio_s,detalhe
+1796580159.334,2026-12-06 18:02:39.333,R10_falso_positivo,1,servidor,inicio,,,,0.006,modo=detect
+1796580165.713,2026-12-06 18:02:45.713,R10_falso_positivo,1,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,02:42:ac:17:00:99,6.386,

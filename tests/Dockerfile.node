@@ -1,0 +1,28 @@
+# Imagem "no" headless para o banco de ensaios automatico (atacante e vitima).
+# Sem ambiente grafico: so as ferramentas de linha de comando necessarias para
+# medir, de forma reprodutivel, o ataque, a deteccao e a mitigacao.
+FROM kalilinux/kali-rolling
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Evitar a pergunta interativa do tshark/wireshark durante o apt
+RUN echo "wireshark-common wireshark-common/install-setuid boolean false" \
+        | debconf-set-selections
+
+RUN apt update && apt install -y \
+    python3-scapy \
+    nftables \
+    iproute2 \
+    iputils-ping \
+    mariadb-client \
+    tshark \
+    tcpdump \
+    arpwatch \
+    procps \
+    openssl \
+    && apt clean
+
+WORKDIR /lab
+
+# Mantem o container vivo; os ensaios entram por 'docker exec'.
+CMD ["sleep", "infinity"]

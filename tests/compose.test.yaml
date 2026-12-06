@@ -1,0 +1,61 @@
+# Banco de ensaios headless para a Parte 2 (metricas e comparativos).
+# Rede 172.23.0.0/24 (distinta da 172.19.0.0/24 do lab visual, para poderem
+# coexistir). Os scripts da pasta tests/ sao montados em /lab em cada container.
+#
+#   Servidor  172.23.0.4   MariaDB + detetor/arpwatch (deteccao e mitigacao)
+#   Atacante  172.23.0.2   ataque ARP + captura (tshark)
+#   Vitima    172.23.0.3   cliente SQL (carga + latencia) + detetor (2.o host)
+#
+# Arrancar:   docker compose -f compose.test.yaml up -d --build
+# Testar:     ./run_tests.sh
+# Parar:      docker compose -f compose.test.yaml down
+
+services:
+  test-server:
+    build: ../server
+    container_name: test-server
+    shm_size: "512m"
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - .:/lab
+      - test-db:/var/lib/mysql
+    networks:
+      mitm-test:
+        ipv4_address: 172.23.0.4
+
+  test-attacker:
+    build:
+      context: .
+      dockerfile: Dockerfile.node
+    container_name: test-attacker
+    cap_add: [NET_ADMIN, NET_RAW]
+    sysctls:
+      net.ipv4.ip_forward: "1"
+    volumes:
+      - .:/lab
+    networks:
+      mitm-test:
+        ipv4_address: 172.23.0.2
+
+  test-victim:
+    build:
+      context: .
+      dockerfile: Dockerfile.node
+    container_name: test-victim
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - .:/lab
+    networks:
+      mitm-test:
+        ipv4_address: 172.23.0.3
+
+volumes:
+  test-db:
+
+networks:
+  mitm-test:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.23.0.0/24
+          gateway: 172.23.0.1

@@ -1,0 +1,9 @@
+cenario,descricao,latencia_ms,latencia_sd,sucesso_%,pacotes_3306_med,sql_legivel,queries_legiveis_med,t_detecao_detetor_s,t_detecao_detetor_sd,t_detecao_arpwatch_s,t_detecao_arpwatch_sd,detecoes
+S0_baseline,Sem ataque (referencia),6.4,0.5,100.0,0.0,NAO,0.0,-,-,-,-,-
+S1_sem_defesa,"Ataque, sem defesa",6.6,0.7,100.0,354.0,SIM,12.0,-,-,-,-,-
+S2_tls,Ataque + TLS,12.3,0.6,100.0,552.0,NAO,0.0,-,-,-,-,-
+S3_arp_estatico,Ataque + ARP estatico,6.4,0.5,100.0,0.0,NAO,0.0,-,-,-,-,-
+S4_detetor_v1,Ataque + detetor v1,92.2,296.5,33.3,24.0,NAO,0.0,0.023,0.004,-,-,3/3
+S5_detetor_v2,Ataque + detetor v2,6.6,0.5,100.0,0.0,NAO,0.0,0.031,0.006,-,-,3/3
+S6_arpwatch,Ataque + arpwatch (baseline),6.6,0.4,100.0,356.7,SIM,12.0,-,-,0.168,0.038,3/3
+S7_tudo,Ataque + tudo (v2+TLS+estatico),12.3,0.8,100.0,0.0,NAO,0.0,0.026,0.004,-,-,3/3

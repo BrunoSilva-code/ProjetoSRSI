@@ -110,7 +110,28 @@ nft list ruleset        # deve mostrar  ether saddr <MAC_do_atacante> drop
 
 Para terminar o Ettercap, **Ctrl+C** no terminal onde está a correr.
 
+## Parte 2 — Testes, métricas e comparativos
+
+A componente experimental da Parte 2 (validação com métricas e comparação do
+detetor próprio com o `arpwatch`) está na pasta [`tests/`](tests/). É um
+laboratório *headless* (sem GUI) que corre o ciclo ataque → deteção → mitigação
+de forma automática e reprodutível, numa rede isolada própria (`172.23.0.0/24`),
+e recolhe os números para o relatório.
+
+```bash
+cd tests
+docker compose -f compose.test.yaml up -d --build   # arranca os 3 nós
+./run_tests.sh 5                                     # corre a matriz de cenários
+python3 analise.py                                   # gera tabelas e gráficos
+docker compose -f compose.test.yaml down
+```
+
+Ver [`tests/README.md`](tests/README.md) para os detalhes dos cenários e das
+métricas. Este lab de medição é independente do lab visual acima (com VNC,
+Ettercap e Wireshark), que continua a servir para a **demonstração do vídeo**.
+
 ## Notas
 
 - A porta VNC está ligada a `127.0.0.1` e não tem password; usa-a apenas localmente.
 - Os IPs estão fixos na configuração da rede `172.19.0.0/24`. Se essa sub-rede já estiver em uso no computador, altera-a no `compose.yaml`.
+- O lab de medição da Parte 2 usa a sub-rede `172.23.0.0/24`; se estiver ocupada, altera-a no `tests/compose.test.yaml` (e nos scripts).

@@ -1,0 +1,64 @@
+epoch,iso,cenario,rep,host,evento,ip,mac_ref,mac_obs,t_desde_inicio_s,detalhe
+1796579383.387,2026-12-06 17:49:43.386,S5_detetor_v2,1,servidor,inicio,,,,0.015,modo=mitigate
+1796579383.851,2026-12-06 17:49:43.850,S5_detetor_v2,1,vitima,inicio,,,,0.014,modo=mitigate
+1796579390.466,2026-12-06 17:49:50.466,S5_detetor_v2,1,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,7.095,
+1796579390.472,2026-12-06 17:49:50.472,S5_detetor_v2,1,servidor,mitigacao_block,,,0a:1b:05:4d:1f:f0,7.101,nftables drop inet=1 arp=1
+1796579390.474,2026-12-06 17:49:50.474,S5_detetor_v2,1,servidor,mitigacao_arp,172.23.0.3,96:e6:7d:39:69:04,,7.103,ip neigh replace permanent
+1796579390.476,2026-12-06 17:49:50.476,S5_detetor_v2,1,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,7.105,172.23.0.3;172.23.0.2
+1796579390.522,2026-12-06 17:49:50.521,S5_detetor_v2,1,vitima,alerta_mac_mudou,172.23.0.4,ea:9b:9a:47:23:45,0a:1b:05:4d:1f:f0,6.685,
+1796579390.528,2026-12-06 17:49:50.528,S5_detetor_v2,1,vitima,mitigacao_block,,,0a:1b:05:4d:1f:f0,6.691,nftables drop inet=1 arp=1
+1796579390.531,2026-12-06 17:49:50.530,S5_detetor_v2,1,vitima,mitigacao_arp,172.23.0.4,ea:9b:9a:47:23:45,,6.694,ip neigh replace permanent
+1796579390.531,2026-12-06 17:49:50.531,S5_detetor_v2,1,vitima,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,6.694,172.23.0.4;172.23.0.2
+1796579442.327,2026-12-06 17:50:42.327,S7_tudo,1,servidor,inicio,,,,0.016,modo=mitigate
+1796579442.779,2026-12-06 17:50:42.779,S7_tudo,1,vitima,inicio,,,,0.014,modo=mitigate
+1796579449.366,2026-12-06 17:50:49.365,S7_tudo,1,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,7.055,
+1796579449.372,2026-12-06 17:50:49.371,S7_tudo,1,servidor,mitigacao_block,,,0a:1b:05:4d:1f:f0,7.061,nftables drop inet=1 arp=1
+1796579449.374,2026-12-06 17:50:49.374,S7_tudo,1,servidor,mitigacao_arp,172.23.0.3,96:e6:7d:39:69:04,,7.063,ip neigh replace permanent
+1796579449.375,2026-12-06 17:50:49.374,S7_tudo,1,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,7.064,172.23.0.3;172.23.0.2
+1796579449.422,2026-12-06 17:50:49.422,S7_tudo,1,vitima,alerta_mac_mudou,172.23.0.4,ea:9b:9a:47:23:45,0a:1b:05:4d:1f:f0,6.657,
+1796579449.428,2026-12-06 17:50:49.428,S7_tudo,1,vitima,mitigacao_block,,,0a:1b:05:4d:1f:f0,6.663,nftables drop inet=1 arp=1
+1796579449.431,2026-12-06 17:50:49.430,S7_tudo,1,vitima,mitigacao_arp,172.23.0.4,ea:9b:9a:47:23:45,,6.665,ip neigh replace permanent
+1796579449.431,2026-12-06 17:50:49.430,S7_tudo,1,vitima,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,6.666,172.23.0.4;172.23.0.2
+1796579626.100,2026-12-06 17:53:46.099,S5_detetor_v2,2,servidor,inicio,,,,0.016,modo=mitigate
+1796579626.559,2026-12-06 17:53:46.559,S5_detetor_v2,2,vitima,inicio,,,,0.014,modo=mitigate
+1796579633.202,2026-12-06 17:53:53.201,S5_detetor_v2,2,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,7.119,
+1796579633.208,2026-12-06 17:53:53.207,S5_detetor_v2,2,servidor,mitigacao_block,,,0a:1b:05:4d:1f:f0,7.125,nftables drop inet=1 arp=1
+1796579633.210,2026-12-06 17:53:53.210,S5_detetor_v2,2,servidor,mitigacao_arp,172.23.0.3,96:e6:7d:39:69:04,,7.127,ip neigh replace permanent
+1796579633.211,2026-12-06 17:53:53.210,S5_detetor_v2,2,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,7.127,172.23.0.3;172.23.0.2
+1796579633.238,2026-12-06 17:53:53.237,S5_detetor_v2,2,vitima,alerta_mac_mudou,172.23.0.4,ea:9b:9a:47:23:45,0a:1b:05:4d:1f:f0,6.693,
+1796579633.244,2026-12-06 17:53:53.243,S5_detetor_v2,2,vitima,mitigacao_block,,,0a:1b:05:4d:1f:f0,6.699,nftables drop inet=1 arp=1
+1796579633.246,2026-12-06 17:53:53.246,S5_detetor_v2,2,vitima,mitigacao_arp,172.23.0.4,ea:9b:9a:47:23:45,,6.701,ip neigh replace permanent
+1796579633.247,2026-12-06 17:53:53.246,S5_detetor_v2,2,vitima,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,6.702,172.23.0.4;172.23.0.2
+1796579685.128,2026-12-06 17:54:45.128,S7_tudo,2,servidor,inicio,,,,0.016,modo=mitigate
+1796579685.572,2026-12-06 17:54:45.571,S7_tudo,2,vitima,inicio,,,,0.014,modo=mitigate
+1796579692.274,2026-12-06 17:54:52.274,S7_tudo,2,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,7.162,
+1796579692.280,2026-12-06 17:54:52.280,S7_tudo,2,servidor,mitigacao_block,,,0a:1b:05:4d:1f:f0,7.169,nftables drop inet=1 arp=1
+1796579692.283,2026-12-06 17:54:52.282,S7_tudo,2,servidor,mitigacao_arp,172.23.0.3,96:e6:7d:39:69:04,,7.171,ip neigh replace permanent
+1796579692.283,2026-12-06 17:54:52.283,S7_tudo,2,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,7.171,172.23.0.3;172.23.0.2
+1796579692.334,2026-12-06 17:54:52.334,S7_tudo,2,vitima,alerta_mac_mudou,172.23.0.4,ea:9b:9a:47:23:45,0a:1b:05:4d:1f:f0,6.776,
+1796579692.341,2026-12-06 17:54:52.341,S7_tudo,2,vitima,mitigacao_block,,,0a:1b:05:4d:1f:f0,6.783,nftables drop inet=1 arp=1
+1796579692.344,2026-12-06 17:54:52.343,S7_tudo,2,vitima,mitigacao_arp,172.23.0.4,ea:9b:9a:47:23:45,,6.785,ip neigh replace permanent
+1796579692.344,2026-12-06 17:54:52.344,S7_tudo,2,vitima,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,6.786,172.23.0.4;172.23.0.2
+1796579867.823,2026-12-06 17:57:47.823,S5_detetor_v2,3,servidor,inicio,,,,0.017,modo=mitigate
+1796579868.284,2026-12-06 17:57:48.283,S5_detetor_v2,3,vitima,inicio,,,,0.014,modo=mitigate
+1796579874.902,2026-12-06 17:57:54.902,S5_detetor_v2,3,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,7.096,
+1796579874.908,2026-12-06 17:57:54.907,S5_detetor_v2,3,servidor,mitigacao_block,,,0a:1b:05:4d:1f:f0,7.101,nftables drop inet=1 arp=1
+1796579874.910,2026-12-06 17:57:54.909,S5_detetor_v2,3,servidor,mitigacao_arp,172.23.0.3,96:e6:7d:39:69:04,,7.104,ip neigh replace permanent
+1796579874.910,2026-12-06 17:57:54.910,S5_detetor_v2,3,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,7.104,172.23.0.3;172.23.0.2
+1796579874.954,2026-12-06 17:57:54.954,S5_detetor_v2,3,vitima,alerta_mac_mudou,172.23.0.4,ea:9b:9a:47:23:45,0a:1b:05:4d:1f:f0,6.684,
+1796579874.961,2026-12-06 17:57:54.960,S5_detetor_v2,3,vitima,mitigacao_block,,,0a:1b:05:4d:1f:f0,6.690,nftables drop inet=1 arp=1
+1796579874.963,2026-12-06 17:57:54.962,S5_detetor_v2,3,vitima,mitigacao_arp,172.23.0.4,ea:9b:9a:47:23:45,,6.693,ip neigh replace permanent
+1796579874.963,2026-12-06 17:57:54.963,S5_detetor_v2,3,vitima,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,6.693,172.23.0.4;172.23.0.2
+1796579968.290,2026-12-06 17:59:28.289,S7_tudo,3,servidor,inicio,,,,0.016,modo=mitigate
+1796579968.738,2026-12-06 17:59:28.737,S7_tudo,3,vitima,inicio,,,,0.014,modo=mitigate
+1796579975.386,2026-12-06 17:59:35.385,S7_tudo,3,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,7.113,
+1796579975.392,2026-12-06 17:59:35.391,S7_tudo,3,servidor,mitigacao_block,,,0a:1b:05:4d:1f:f0,7.118,nftables drop inet=1 arp=1
+1796579975.394,2026-12-06 17:59:35.394,S7_tudo,3,servidor,mitigacao_arp,172.23.0.3,96:e6:7d:39:69:04,,7.121,ip neigh replace permanent
+1796579975.395,2026-12-06 17:59:35.394,S7_tudo,3,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,7.121,172.23.0.3;172.23.0.2
+1796579975.434,2026-12-06 17:59:35.434,S7_tudo,3,vitima,alerta_mac_mudou,172.23.0.4,ea:9b:9a:47:23:45,0a:1b:05:4d:1f:f0,6.710,
+1796579975.440,2026-12-06 17:59:35.440,S7_tudo,3,vitima,mitigacao_block,,,0a:1b:05:4d:1f:f0,6.716,nftables drop inet=1 arp=1
+1796579975.443,2026-12-06 17:59:35.442,S7_tudo,3,vitima,mitigacao_arp,172.23.0.4,ea:9b:9a:47:23:45,,6.719,ip neigh replace permanent
+1796579975.443,2026-12-06 17:59:35.443,S7_tudo,3,vitima,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,6.719,172.23.0.4;172.23.0.2
+1796580010.798,2026-12-06 18:00:10.798,R5_ataque_previo,1,servidor,inicio,,,,0.007,modo=detect
+1796580011.050,2026-12-06 18:00:11.050,R5_ataque_previo,1,servidor,alerta_mac_mudou,172.23.0.3,96:e6:7d:39:69:04,0a:1b:05:4d:1f:f0,0.259,
+1796580011.051,2026-12-06 18:00:11.050,R5_ataque_previo,1,servidor,alerta_mac_duplicado,,,0a:1b:05:4d:1f:f0,0.259,172.23.0.3;172.23.0.2
